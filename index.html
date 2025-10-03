@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="contact-form">
+         <h2>Create ID Card</h2>
+
+    <label>Name:</label>
+    <input type="text" id="name" required>
+
+    <label>Email:</label>
+    <input type="email" id="email" required>
+
+    <label>Profession:</label>
+    <input type="text" id="profession" required>
+
+    <label>Image URL:</label>
+    <input type="text" id="image" value="fried-chicken-breast-cheese-tomato-french-fries-ketchup-green-salad-side-view-jpg.jpg" required>
+
+    <button type="submit">Generate Card</button>
+
+    </form>
+
+      <div id="idCard">
+    <img id="cardImage" src="" alt="Profile">
+    <h3 id="cardName"></h3>
+    <p id="cardEmail"></p>
+    <p id="cardProfession"></p>
+  </div>
+
+
+    <script>
+
+   let form = document.getElementById('contactForm');
+    let idCard = document.getElementById('idCard');
+    let cardName = document.getElementById('cardName');
+    let cardEmail = document.getElementById('cardEmail');
+    let cardProfession = document.getElementById('cardProfession');
+    let cardImage = document.getElementById('cardImage');
+      
+         let name = document.getElementById('name').value;
+        let email = document.getElementById('email').value;
+        let profession=document.getElementById('profession').value;
+        let image = document.getElementById('image').value;
+
+
+         cardName.textContent = name;
+      cardEmail.textContent = email;
+      cardProfession.textContent = profession;
+      cardImage.src = image;
+
+        idCard.style.display = 'block';
+       
+    </script>
+</body>
+</html>
