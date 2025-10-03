@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form id="contact-form">
+    <form id="form">
          <h2>Create ID Card</h2>
 
     <label>Name:</label>
@@ -36,23 +36,22 @@
 
     <script>
 
-   let form = document.getElementById('contactForm');
+   let form = document.getElementById('form');
     let idCard = document.getElementById('idCard');
     let cardName = document.getElementById('cardName');
     let cardEmail = document.getElementById('cardEmail');
     let cardProfession = document.getElementById('cardProfession');
-    let cardImage = document.getElementById('cardImage');
       
          let name = document.getElementById('name').value;
         let email = document.getElementById('email').value;
         let profession=document.getElementById('profession').value;
-        let image = document.getElementById('image').value;
+        let cardimage = document.getElementById('image').value;
 
 
          cardName.textContent = name;
       cardEmail.textContent = email;
       cardProfession.textContent = profession;
-      cardImage.src = image;
+      cardimage.src = image;
 
         idCard.style.display = 'block';
        
